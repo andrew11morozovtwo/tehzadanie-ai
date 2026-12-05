@@ -56,6 +56,8 @@ https://ai-mieniedzhier-sbora-triebovanii.replit.app/dashboard
 7. Проверяет Markdown/JSON-документ в предпросмотре.
 8. Отправляет финальную версию разработчику или возвращается к диалогу для дополнений.
    ![Точка входа](https://raw.githubusercontent.com/andrew11morozovtwo/tehzadanie-ai/main/img/2026-12-05_12-06-32.png)
+
+    ![Точка входа](https://raw.githubusercontent.com/andrew11morozovtwo/tehzadanie-ai/main/img/2026-12-05_12-39-35 (1).png)
 ### Голосовой ввод на смартфоне
 
 В чате можно надиктовать ответ вместо набора текста:
